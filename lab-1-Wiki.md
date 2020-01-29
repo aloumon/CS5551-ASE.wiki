@@ -23,19 +23,19 @@ Gitshell
 
 
 
-Github 
+1. Github 
 
-Zenhub 
+1. Zenhub 
 
-Creately 
+1. Creately 
 
-Webstorm 
+1. Webstorm 
 
-Brackets 
+1. Brackets 
 
-Node 
+1. Node 
 
-Ionic 
+1. Ionic 
 
 **For video check this link below :**
 Click Link
