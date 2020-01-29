@@ -8,19 +8,21 @@ Claude Aloumon https://github.com/aloumon/CS5551-ASE.git
 **Requirements:**
 In our first lab our goal was to:
 
-* a-Install below softwares/technologies:a.GitHub desktop and Gitshellb.Zen Hub Pluginc.Creatly accountd.Web storm and Bracketsf, Ionic CLIg, Node and NPM
-* b-Capture screenshots for proof of installation for each software.
-* c-Create a wiki page for Lab-1 with the screen shots and small write up related to the installation.
+1. Install below softwares/technologies:a.GitHub desktop and Gitshellb.Zen Hub Pluginc.Creatly accountd.Web storm and Bracketsf, Ionic CLIg, Node and NPM
+
+1. Capture screenshots for proof of installation for each software.
+
+1. Create a wiki page for Lab-1 with the screen shots and small write up related to the installation.
 
 **workflow**
-a-1st, Install GitHub on my laptop and connected to my account.
-b-Then, I signed up for Zen Hub and Creatly.
-c-Also, Install Creatly with Webstorm on my laptop
-d-4th, Install Node and NPM
-Finally, created wiki report and took screenshots for each one of them.
-e-**Screenshots**
+1. 1st, Install GitHub on my laptop and connected to my account.
+1. Then, I signed up for Zen Hub and Creatly.
+1. Also, Install Creatly with Webstorm on my laptop
+1. 4th, Install Node and NPM
+1. Finally, created wiki report and took screenshots for each one of them.
+ 
+ **Screenshots**
 Gitshell
-
 
 
 1. Github 
