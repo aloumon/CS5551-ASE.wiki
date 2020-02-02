@@ -38,6 +38,7 @@ Gitshell
 1. Brackets 
 ![image](https://user-images.githubusercontent.com/60244009/73606126-80ecab80-456c-11ea-9105-4a771ded03a7.png)
 1. Node 
+![image](https://user-images.githubusercontent.com/60244009/73606174-2dc72880-456d-11ea-81d8-8d6b4b7dc613.png)
 
 1. Ionic 
 
