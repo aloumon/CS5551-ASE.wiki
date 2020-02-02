@@ -36,7 +36,7 @@ Gitshell
 1. Webstorm 
 ![image](https://user-images.githubusercontent.com/60244009/73606029-46ceda00-456b-11ea-8535-77c1d5278faa.png)
 1. Brackets 
-
+![image](https://user-images.githubusercontent.com/60244009/73606126-80ecab80-456c-11ea-9105-4a771ded03a7.png)
 1. Node 
 
 1. Ionic 
