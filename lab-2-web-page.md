@@ -10,10 +10,10 @@
 
 Create a single page application using bootstrap framework
 
-The page should have two text fields that takes state code for example: MO or city name: Kansas City.
-Pass those values and display weather details ofthe city like temperature, wind, pressure, humidity etc.
-Also display the hourly forecast (any 2-3 details from the API) for 5 hours in the city entered
-Workflow:
+1.The page should have two text fields that takes state code for example: MO or city name: Kansas City.
+2.Pass those values and display weather details ofthe city like temperature, wind, pressure, humidity etc.
+3.Also display the hourly forecast (any 2-3 details from the API) for 5 hours in the city entered
+# Workflow:
 1st, create html web page and customize it
 Call hourly forecast data using this API `pro.openweathermap.org/data/2.5/forecast/hourly?q={city name},{country code}`
 Also, display the hourly forecast for 5 hours in the city entered using this API pro.openweathermap.org/data/2.5/forecast/hourly?zip={zip code},{country code}
