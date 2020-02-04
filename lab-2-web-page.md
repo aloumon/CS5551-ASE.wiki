@@ -1,1 +1,29 @@
-lab 2
+Lab 2 Weather Web Page
+Alshaikh1abbas edited this page 2 days ago · 1 revision
+Weather Web Page
+Team Lab Details:
+Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE
+Claude Aloumon https://github.com/aloumon/CS5551-ASE
+Requirements:
+Create a single page application using bootstrap framework
+
+The page should have two text fields that takes state code for example: MO or city name: Kansas City.
+Pass those values and display weather details ofthe city like temperature, wind, pressure, humidity etc.
+Also display the hourly forecast (any 2-3 details from the API) for 5 hours in the city entered
+Workflow:
+1st, create html web page and customize it
+Call hourly forecast data using this API pro.openweathermap.org/data/2.5/forecast/hourly?q={city name},{country code}
+Also, display the hourly forecast for 5 hours in the city entered using this API pro.openweathermap.org/data/2.5/forecast/hourly?zip={zip code},{country code}
+4th, search for any city and see the results
+Finally, created wiki report and took screenshots for each one of them and record YouTube video.
+Screenshots:
+Searching result for Houston City  Searching result for Missouri City 
+
+For video check this link below :
+Click Link
+
+All Codes & Files in this link below :
+Click Link
+
+Conclusion:
+In conclusion, we were able to do Lab 2 with some help and learn how to use API and bootstrap in webstorm app.
