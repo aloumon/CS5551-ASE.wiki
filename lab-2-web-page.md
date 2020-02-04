@@ -1,10 +1,13 @@
-Lab 2 Weather Web Page
-Alshaikh1abbas edited this page 2 days ago · 1 revision
-Weather Web Page
-Team Lab Details:
-Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE
-Claude Aloumon https://github.com/aloumon/CS5551-ASE
-Requirements:
+# Lab 2 Weather Web Page
+
+**Weather Web Page**
+
+## Team Lab Details:
+1. Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE
+2. Claude Aloumon https://github.com/aloumon/CS5551-ASE
+
+## Requirements:
+
 Create a single page application using bootstrap framework
 
 The page should have two text fields that takes state code for example: MO or city name: Kansas City.
@@ -12,12 +15,16 @@ Pass those values and display weather details ofthe city like temperature, wind,
 Also display the hourly forecast (any 2-3 details from the API) for 5 hours in the city entered
 Workflow:
 1st, create html web page and customize it
-Call hourly forecast data using this API pro.openweathermap.org/data/2.5/forecast/hourly?q={city name},{country code}
+Call hourly forecast data using this API `pro.openweathermap.org/data/2.5/forecast/hourly?q={city name},{country code}`
 Also, display the hourly forecast for 5 hours in the city entered using this API pro.openweathermap.org/data/2.5/forecast/hourly?zip={zip code},{country code}
 4th, search for any city and see the results
 Finally, created wiki report and took screenshots for each one of them and record YouTube video.
+
 Screenshots:
-Searching result for Houston City  Searching result for Missouri City 
+
+Searching result for Houston City 
+![](https://github.com/aloumon/CS5551-ASE/blob/master/Lab_2/in_houston.png)
+ Searching result for Missouri City 
 
 For video check this link below :
 Click Link
