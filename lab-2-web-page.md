@@ -39,7 +39,7 @@ For video check this link below :
 
 
 All Codes & Files in this link below :
-Click Link
+[click link](https://github.com/aloumon/CS5551-ASE/tree/master/Lab_2)
 
 Conclusion:
 In conclusion, we were able to do Lab 2 with some help and learn how to use API and bootstrap in webstorm app.
