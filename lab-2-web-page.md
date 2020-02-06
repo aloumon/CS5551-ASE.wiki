@@ -33,7 +33,7 @@ Screenshots:
 Searching result for Houston City 
 ![](https://github.com/aloumon/CS5551-ASE/blob/master/Lab_2/in_houston.png)
  Searching result for Missouri City 
-![](https://github.com/aloumon/CS5551-ASE/blob/master/Lab_2/in_houston.png)
+
 For video check this link below :
 Click Link
 
