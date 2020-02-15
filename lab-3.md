@@ -5,8 +5,8 @@ Application to detect food energetic value
 2. Claude Aloumon https://github.com/aloumon/CS5551-ASE
 # Requirements:
  The objective of this lab is consist on the fact that the app should have a login and register pages that would help the user to access the food analyzer tool. This lab should use the following API link:
-  https://api.nutritionix.com/v1_1/search
- https://responsivevoice.org/api/
+  * https://api.nutritionix.com/v1_1/search
+  * https://responsivevoice.org/api/
 # Workflow
 
 App Files
@@ -375,282 +375,282 @@ Usually, with this file, if the API sends a 401, the app logs off and throws an 
 `}`
 
 ### Login Page
- as advised by the instructor not to stand from the scratch, our researches were based on the Angular 7 - User Registration and Login Example & Tutorial of Jason Watmore.
+ As advised by the instructor not to stand from the scratch, our researches were based on the Angular 7 - User Registration and Login Example & Tutorial of Jason Watmore.
 
 Login Page
 
 login.component.html
-The following code handles the display of the login form.
+WE can observe the display of the login form through the following coding file.
 
-<div *ngIf="error" class="alert alert-danger">{{error}}</div>
-<div *ngIf="success" class="alert alert-success">{{success}}</div>
-<h2>Login</h2>
-<form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
-    <div class="form-group">
-        <label for="username">Username</label>
-        <input type="text" formControlName="username" class="form-control" [ngClass]="{ 'is-invalid': submitted && f.username.errors }" />
-        <div *ngIf="submitted && f.username.errors" class="invalid-feedback">
-            <div *ngIf="f.username.errors.required">Username is required</div>
-        </div>
-    </div>
-    <div class="form-group">
-        <label for="password">Password</label>
-        <input type="password" formControlName="password" class="form-control" [ngClass]="{ 'is-invalid': submitted && f.password.errors }" />
-        <div *ngIf="submitted && f.password.errors" class="invalid-feedback">
-            <div *ngIf="f.password.errors.required">Password is required</div>
-        </div>
-    </div>
-    <div class="form-group">
-        <button [disabled]="loading" class="btn btn-primary">
-            <span *ngIf="loading" class="spinner-border spinner-border-sm mr-1"></span>
-            Login
-        </button>
-        <a routerLink="/register" class="btn btn-link">Register</a>
-    </div>
-</form>
-login.component.ts
-This file handles the functions of the login form.
+`<div *ngIf="error" class="alert alert-danger">{{error}}</div>`
+`<div *ngIf="success" class="alert alert-success">{{success}}</div>`
+`<h2>Login</h2>`
+`<form [formGroup]="loginForm" (ngSubmit)="onSubmit()">`
+    `<div class="form-group">`
+        `<label for="username">Username</label>`
+        `<input type="text" formControlName="username" class="form-control" [ngClass]="{ 'is-invalid': submitted && f.username.errors }" />`
+        `<div *ngIf="submitted && f.username.errors" class="invalid-feedback">`
+            `<div *ngIf="f.username.errors.required">Username is required</div>`
+        `</div>`
+    `</div>`
+    `<div class="form-group">`
+        `<label for="password">Password</label>`
+        `<input type="password" formControlName="password" class="form-control" [ngClass]="{ 'is-invalid': submitted && f.password.errors }" />`
+        `<div *ngIf="submitted && f.password.errors" class="invalid-feedback">`
+            `<div *ngIf="f.password.errors.required">Password is required</div>`
+        `</div>`
+    `</div>`
+    `<div class="form-group">`
+        `<button [disabled]="loading" class="btn btn-primary">`
+            `<span *ngIf="loading" class="spinner-border spinner-border-sm mr-1"></span>`
+            `Login`
+        `</button>`
+        `<a routerLink="/register" class="btn btn-link">Register</a>`
+    `</div>`
+`</form>`
+`login.component.ts`
+`This file handles the functions of the login form.`
 
-import { Component, OnInit } from '@angular/core';
-import { Router, ActivatedRoute } from '@angular/router';
-import { FormBuilder, FormGroup, Validators } from '@angular/forms';
-import { first } from 'rxjs/operators';
+`import { Component, OnInit } from '@angular/core';`
+`import { Router, ActivatedRoute } from '@angular/router';`
+`import { FormBuilder, FormGroup, Validators } from '@angular/forms';`
+`import { first } from 'rxjs/operators';`
 
-import { AuthenticationService } from '../_services'
+`import { AuthenticationService } from '../_services'`
 
-@Component({ templateUrl: 'login.component.html' })
-export class LoginComponent implements OnInit {
-    loginForm: FormGroup;
-    loading = false;
-    submitted = false;
-    returnUrl: string;
-    error: string;
-    success: string
+`@Component({ templateUrl: 'login.component.html' })`
+`export class LoginComponent implements OnInit {`
+    `loginForm: FormGroup;`
+    `loading = false;`
+    `submitted = false;`
+    `returnUrl: string;`
+    `error: string;`
+    `success: string`
 
-    constructor(
-        private formBuilder: FormBuilder,
-        private route: ActivatedRoute,
-        private router: Router,
-        private authenticationService: AuthenticationService
-    ) {
-        // redirect to home if already logged in
-        if (this.authenticationService.currentUserValue) {
-            this.router.navigate(['/']);
-        }
-    }
+    `constructor(`
+        `private formBuilder: FormBuilder,`
+        `private route: ActivatedRoute,`
+        `private router: Router,`
+        `private authenticationService: AuthenticationService`
+    `) {`
+        `// redirect to home if already logged in`
+        `if (this.authenticationService.currentUserValue) {`
+            `this.router.navigate(['/']);`
+        `}`
+    `}`
 
-    ngOnInit() {
-        this.loginForm = this.formBuilder.group({
-            username: ['', Validators.required],
-            password: ['', Validators.required]
-        });
+    `ngOnInit() {`
+        `this.loginForm = this.formBuilder.group({`
+            `username: ['', Validators.required],`
+            `password: ['', Validators.required]`
+        `});`
 
-        // get return url from route parameters or default to '/'
-        this.returnUrl = this.route.snapshot.queryParams['returnUrl'] || '/';
+        `// get return url from route parameters or default to '/'`
+        `this.returnUrl = this.route.snapshot.queryParams['returnUrl'] || '/';`
 
-        // show success message on registration
-        if (this.route.snapshot.queryParams['registered']) {
-            this.success = 'Registration successful';
-        }
-    }
+        `// show success message on registration`
+        `if (this.route.snapshot.queryParams['registered']) {`
+            `this.success = 'Registration successful';`
+        `}`
+    `}`
 
-    // convenience getter for easy access to form fields
-    get f() { return this.loginForm.controls; }
+    `// convenience getter for easy access to form fields`
+    `get f() { return this.loginForm.controls; }`
 
-    onSubmit() {
-        this.submitted = true;
+    `onSubmit() {`
+        `this.submitted = true;`
 
-        // reset alerts on submit
-        this.error = null;
-        this.success = null;
+        `// reset alerts on submit`
+        `this.error = null;`
+        `this.success = null;`
 
-        // stop here if form is invalid
-        if (this.loginForm.invalid) {
-            return;
-        }
+        `// stop here if form is invalid`
+        `if (this.loginForm.invalid) {`
+            `return;`
+        `}`
 
-        this.loading = true;
-        this.authenticationService.login(this.f.username.value, this.f.password.value)
-            .pipe(first())
-            .subscribe(
-                data => {
-                    this.router.navigate([this.returnUrl]);
-                },
-                error => {
-                    this.error = error;
-                    this.loading = false;
-                });
-    }
-}
+        `this.loading = true;`
+        `this.authenticationService.login(this.f.username.value, this.f.password.value)`
+            `.pipe(first())`
+            `.subscribe(`
+                `data => {`
+                    `this.router.navigate([this.returnUrl]);`
+                `},`
+                `error => {`
+                    `this.error = error;`
+                    `this.loading = false;`
+                `});`
+    `}`
+`}`
+### Registration Page
+AS for any regular registration form, this component is the standpoint for any User having the first contact with the tool. 
+
 Registration Page
-This component was adapted from Angular 7 - User Registration and Login Example & Tutorial. This component allows users to create a profile for login purposes.
 
-Registration Page
+### register.component.html
+ The code file behind the registration form is revealed as follow.
 
-register.component.html
-This file handles the display of the registration web form.
+`<div *ngIf="error" class="alert alert-danger">{{error}}</div>`
+`<h2>Register</h2>`
+`<form [formGroup]="registerForm" (ngSubmit)="onSubmit()">`
+    `<div class="form-group">`
+        `<label for="firstName">First Name</label>`
+        `<input type="text" formControlName="firstName" class="form-control" [ngClass]="{ 'is-invalid': submitted && f.firstName.errors }" />`
+        `<div *ngIf="submitted && f.firstName.errors" class="invalid-feedback">`
+            `<div *ngIf="f.firstName.errors.required">First Name is required</div>`
+        `</div>`
+    `</div>`
+    `<div class="form-group">`
+        `<label for="lastName">Last Name</label>`
+        `<input type="text" formControlName="lastName" class="form-control" [ngClass]="{ 'is-invalid': submitted && f.lastName.errors }" />`
+        `<div *ngIf="submitted && f.lastName.errors" class="invalid-feedback">`
+            `<div *ngIf="f.lastName.errors.required">Last Name is required</div>`
+        `</div>`
+    `</div>`
+    `<div class="form-group">`
+        `<label for="username">Username</label>`
+        `<input type="text" formControlName="username" class="form-control" [ngClass]="{ 'is-invalid': submitted && f.username.errors }" />`
+        `<div *ngIf="submitted && f.username.errors" class="invalid-feedback">`
+            `<div *ngIf="f.username.errors.required">Username is required</div>`
+        `</div>`
+    `</div>`
+    `<div class="form-group">`
+        `<label for="password">Password</label>`
+        `<input type="password" formControlName="password" class="form-control" [ngClass]="{ 'is-invalid': submitted && f.password.errors }" />`
+        `<div *ngIf="submitted && f.password.errors" class="invalid-feedback">`
+            `<div *ngIf="f.password.errors.required">Password is required</div>`
+            `<div *ngIf="f.password.errors.minlength">Password must be at least 6 characters</div>`
+        `</div>`
+    `</div>`
+    `<div class="form-group">`
+        `<button [disabled]="loading" class="btn btn-primary">`
+            `<span *ngIf="loading" class="spinner-border spinner-border-sm mr-1"></span>`
+            `Register`
+        `</button>`
+        `<a routerLink="/login" class="btn btn-link">Cancel</a>`
+    `</div>`
+`</form>`
+### register.component.ts
+This angular typical  file initializes the registration web form by controlling the form submission.
 
-<div *ngIf="error" class="alert alert-danger">{{error}}</div>
-<h2>Register</h2>
-<form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
-    <div class="form-group">
-        <label for="firstName">First Name</label>
-        <input type="text" formControlName="firstName" class="form-control" [ngClass]="{ 'is-invalid': submitted && f.firstName.errors }" />
-        <div *ngIf="submitted && f.firstName.errors" class="invalid-feedback">
-            <div *ngIf="f.firstName.errors.required">First Name is required</div>
-        </div>
-    </div>
-    <div class="form-group">
-        <label for="lastName">Last Name</label>
-        <input type="text" formControlName="lastName" class="form-control" [ngClass]="{ 'is-invalid': submitted && f.lastName.errors }" />
-        <div *ngIf="submitted && f.lastName.errors" class="invalid-feedback">
-            <div *ngIf="f.lastName.errors.required">Last Name is required</div>
-        </div>
-    </div>
-    <div class="form-group">
-        <label for="username">Username</label>
-        <input type="text" formControlName="username" class="form-control" [ngClass]="{ 'is-invalid': submitted && f.username.errors }" />
-        <div *ngIf="submitted && f.username.errors" class="invalid-feedback">
-            <div *ngIf="f.username.errors.required">Username is required</div>
-        </div>
-    </div>
-    <div class="form-group">
-        <label for="password">Password</label>
-        <input type="password" formControlName="password" class="form-control" [ngClass]="{ 'is-invalid': submitted && f.password.errors }" />
-        <div *ngIf="submitted && f.password.errors" class="invalid-feedback">
-            <div *ngIf="f.password.errors.required">Password is required</div>
-            <div *ngIf="f.password.errors.minlength">Password must be at least 6 characters</div>
-        </div>
-    </div>
-    <div class="form-group">
-        <button [disabled]="loading" class="btn btn-primary">
-            <span *ngIf="loading" class="spinner-border spinner-border-sm mr-1"></span>
-            Register
-        </button>
-        <a routerLink="/login" class="btn btn-link">Cancel</a>
-    </div>
-</form>
-register.component.ts
-This file initializes the registration web form and handles submission of the form.
+`import { Component, OnInit } from '@angular/core';`
+`import { Router } from '@angular/router';`
+`import { FormBuilder, FormGroup, Validators } from '@angular/forms';`
+`import { first } from 'rxjs/operators';`
 
-import { Component, OnInit } from '@angular/core';
-import { Router } from '@angular/router';
-import { FormBuilder, FormGroup, Validators } from '@angular/forms';
-import { first } from 'rxjs/operators';
+`import { UserService, AuthenticationService } from '../_services';`
 
-import { UserService, AuthenticationService } from '../_services';
+`@Component({ templateUrl: 'register.component.html' })`
+`export class RegisterComponent implements OnInit {`
+    `registerForm: FormGroup;`
+    `loading = false;`
+    `submitted = false;`
+    `error: string;`
 
-@Component({ templateUrl: 'register.component.html' })
-export class RegisterComponent implements OnInit {
-    registerForm: FormGroup;
-    loading = false;
-    submitted = false;
-    error: string;
+    `constructor(`
+        `private formBuilder: FormBuilder,`
+        `private router: Router,`
+        `private authenticationService: AuthenticationService,`
+        `private userService: UserService`
+    `) {`
+        `// redirect to home if already logged in`
+        `if (this.authenticationService.currentUserValue) {`
+            `this.router.navigate(['/']);`
+        `}`
+    `}`
 
-    constructor(
-        private formBuilder: FormBuilder,
-        private router: Router,
-        private authenticationService: AuthenticationService,
-        private userService: UserService
-    ) {
-        // redirect to home if already logged in
-        if (this.authenticationService.currentUserValue) {
-            this.router.navigate(['/']);
-        }
-    }
+    `ngOnInit() {`
+        `this.registerForm = this.formBuilder.group({`
+            `firstName: ['', Validators.required],`
+            `lastName: ['', Validators.required],`
+            `username: ['', Validators.required],`
+            `password: ['', [Validators.required, Validators.minLength(6)]]`
+        `});`
+    `}`
 
-    ngOnInit() {
-        this.registerForm = this.formBuilder.group({
-            firstName: ['', Validators.required],
-            lastName: ['', Validators.required],
-            username: ['', Validators.required],
-            password: ['', [Validators.required, Validators.minLength(6)]]
-        });
-    }
+    `// convenience getter for easy access to form fields`
+    `get f() { return this.registerForm.controls; }`
 
-    // convenience getter for easy access to form fields
-    get f() { return this.registerForm.controls; }
+    `onSubmit() {`
+        `this.submitted = true;`
 
-    onSubmit() {
-        this.submitted = true;
+        `// stop here if form is invalid`
+        `if (this.registerForm.invalid) {`
+            `return;`
+        `}`
 
-        // stop here if form is invalid
-        if (this.registerForm.invalid) {
-            return;
-        }
+        `this.loading = true;`
+        `this.userService.register(this.registerForm.value)`
+            `.pipe(first())`
+            `.subscribe(`
+                `data => {`
+                    `this.router.navigate(['/login'], { queryParams: { registered: true }});`
+                `},`
+                `error => {`
+                    `this.error = error;`
+                    `this.loading = false;`
+                `});`
+    `}`
+`}`
+### Main Page
+The User access this page when the login is successfully proceeded. It contains the link to the nutrition and voice recognition  API mentioned above. Here, the name of the meal to be analyzed is said or typed into a text area to research its energetic contents.   
 
-        this.loading = true;
-        this.userService.register(this.registerForm.value)
-            .pipe(first())
-            .subscribe(
-                data => {
-                    this.router.navigate(['/login'], { queryParams: { registered: true }});
-                },
-                error => {
-                    this.error = error;
-                    this.loading = false;
-                });
-    }
-}
-Main Page
-This page was developed from the APIs api.nutritionix.com and responsivevoice.org. This page provides a means of entering a food item name into a text field and searching the database to see the amount of calories in a serving and the weight of the serving. The name of the food item is also said through a TTS API.
+The coding system is build as follow.
 
-The following code creates the basic web form.
-
-<p>Please enter the name of a food item to retrieve the amount of calories contained in a serving and its weight:</p>
-<form [formGroup]="foodForm" (ngSubmit)="onSubmit()">
-    <div class="form-group">
-        <label for="FoodItem">Food Item</label>
-        <input type="text" id="FoodItem" formControlName="FoodItem" class="form-control">
-    </div>
-    <div class="form-group">
-        <button onclick="responsiveVoice.speak($('#FoodItem').val());" class="btn btn-primary">
-            Search
-        </button>
-    </div>
-</form>
+`<p>Please enter the name of a food item to retrieve the amount of calories contained in a serving and its weight:</p>`
+`<form [formGroup]="foodForm" (ngSubmit)="onSubmit()">`
+    `<div class="form-group">`
+        `<label for="FoodItem">Food Item</label>`
+        `<input type="text" id="FoodItem" formControlName="FoodItem" class="form-control">`
+    `</div>`
+    `<div class="form-group">`
+        `<button onclick="responsiveVoice.speak($('#FoodItem').val());" class="btn btn-primary">`
+            `Search`
+        `</button>`
+    `</div>`
+`</form>`
 The following displays the nutritional info when it is received.
 
-<div *ngIf="item">
-    <p>Food: {{item.name}}</p>
-    <p>Calories per serving: {{item.calories}}</p>
-    <p>Weight per serving in grams: {{item.weight}}</p>
-</div>
-The following code initializes the web form to get user input and the onSubmit function to handle when a user wants to search for a food item.
+`<div *ngIf="item">`
+    `<p>Food: {{item.name}}</p>`
+    `<p>Calories per serving: {{item.calories}}</p>`
+    `<p>Weight per serving in grams: {{item.weight}}</p>`
+`</div>`
+`The following code initializes the web form to get user input and the onSubmit function to handle when a user wants to search for a food item.`
 
-import { Component, OnInit } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
-import { FormBuilder, FormGroup, Validators } from '@angular/forms';
+`import { Component, OnInit } from '@angular/core';`
+`import { HttpClient } from '@angular/common/http';`
+`import { FormBuilder, FormGroup, Validators } from '@angular/forms';`
 
-@Component({ templateUrl: 'home.component.html' })
-export class HomeComponent implements OnInit {
-    foodForm: FormGroup;
-    item;
+`@Component({ templateUrl: 'home.component.html' })`
+`export class HomeComponent implements OnInit {`
+    `foodForm: FormGroup;`
+    `item;`
 
-    constructor(
-        private http: HttpClient,
-        private formBuilder: FormBuilder
-    ) { }
+    `constructor(`
+        `private http: HttpClient,`
+        `private formBuilder: FormBuilder`
+    `) { }`
     
-    ngOnInit() {
-        this.foodForm = this.formBuilder.group({
-            FoodItem: ['', Validators.required]
-        });
-    }
+    `ngOnInit() {`
+        `this.foodForm = this.formBuilder.group({`
+            `FoodItem: ['', Validators.required]`
+        `});`
+    `}`
 
-    onSubmit() {
-        const base = 'https://api.nutritionix.com/v1_1/search/';
-        const food = this.foodForm.controls.FoodItem.value + '?results=0:1&fields=*';
-        const appID = '&appId=45876827';
-        const apiKey = '&appKey=5e64cf8b4630c5929e1c40949be9290e';
-        this.http.get(base + food + appID + apiKey)
-            .subscribe((data: any) => this.item = {
-                name: data.hits[0].fields.item_name,
-                calories:  data.hits[0].fields.nf_calories,
-                weight: data.hits[0].fields.nf_serving_weight_grams
-            });
-    }
-}
+    `onSubmit() {`
+        `const base = 'https://api.nutritionix.com/v1_1/search/';`
+        `const food = this.foodForm.controls.FoodItem.value + '?results=0:1&fields=*';`
+        `const appID = '&appId=45876827';`
+        `const apiKey = '&appKey=5e64cf8b4630c5929e1c40949be9290e';`
+        `this.http.get(base + food + appID + apiKey)`
+            `.subscribe((data: any) => this.item = {`
+                `name: data.hits[0].fields.item_name,`
+                `calories:  data.hits[0].fields.nf_calories,`
+                `weight: data.hits[0].fields.nf_serving_weight_grams`
+            `});`
+    `}`
+`}`
 The following is the initial main page. Main Page
 
 The following is the main page with nutritional info of a food item displayed. Nutritional Info
