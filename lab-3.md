@@ -378,6 +378,7 @@ Usually, with this file, if the API sends a 401, the app logs off and throws an 
  As advised by the instructor not to stand from the scratch, our researches were based on the Angular 7 - User Registration and Login Example & Tutorial of Jason Watmore.
 
 Login Page
+![image](https://user-images.githubusercontent.com/60244009/74603573-69d4b000-507a-11ea-9dae-b9bf20d0d7b6.png)
 
 login.component.html
 WE can observe the display of the login form through the following coding file.
