@@ -487,6 +487,9 @@ WE can observe the display of the login form through the following coding file.
 AS for any regular registration form, this component is the standpoint for any User having the first contact with the tool. 
 
 Registration Page
+![image](https://user-images.githubusercontent.com/60244009/74603637-3ba3a000-507b-11ea-9260-f00df7b8668b.png)
+
+
 
 ### register.component.html
  The code file behind the registration form is revealed as follow.
