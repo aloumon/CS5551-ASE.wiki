@@ -656,5 +656,7 @@ The following displays the nutritional info when it is received.
     `}`
 `}`
 The following is the initial main page. Main Page
+![image](https://user-images.githubusercontent.com/60244009/74603702-0186ce00-507c-11ea-8ebc-fdf886f05f5f.png)
+
 
 The following is the main page with nutritional info of a food item displayed. Nutritional Info
