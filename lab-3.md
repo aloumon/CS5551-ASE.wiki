@@ -660,3 +660,5 @@ The following is the initial main page. Main Page
 
 
 The following is the main page with nutritional info of a food item displayed. Nutritional Info
+![image](https://user-images.githubusercontent.com/60244009/74603879-d8673d00-507d-11ea-82a4-7f9e377eb224.png)
+
