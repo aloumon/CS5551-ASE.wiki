@@ -15,7 +15,7 @@
 1. Run the webpage and take screenshots.
 1. Finally, created wiki report & and record YouTube video.
 ### Screenshots of AWS Bucket:
-
+![image](https://user-images.githubusercontent.com/60244009/75600831-f9665f80-5a79-11ea-8b05-d7a727534333.png)
 
 ### Screenshots of the link:
 
