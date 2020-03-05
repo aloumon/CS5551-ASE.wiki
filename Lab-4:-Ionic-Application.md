@@ -1,10 +1,14 @@
-Lab 4 Ionic Application
-Alshaikh1abbas edited this page 3 days ago · 24 revisions
-Simple Ionic Application
-Team Lab Details:
+ # Lab 4 Ionic Application
+
+# Simple Ionic Application
+
+### Team Lab Details:
+
 Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE
 Claude Aloumon https://github.com/aloumon/CS5551-ASE
-Requirements:
+
+### Requirements:
+
 Create a simple ionic application using any of the ionic templates
 _ [tabs, sidemenu] and Make changes to the template to display
 
