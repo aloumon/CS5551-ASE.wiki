@@ -60,6 +60,7 @@ No Activities yet
 
 Look up for item
 
+![image](https://user-images.githubusercontent.com/60244009/76137404-3abeb800-6002-11ea-82c7-a9429957e7fd.png)
 Show more info in this item
 
 
