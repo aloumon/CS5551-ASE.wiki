@@ -37,6 +37,7 @@ Finally, created wiki report & and record YouTube video.
 
 ### Part 1: Login and Registration Activities.
 Login & Signup page
+![image](https://user-images.githubusercontent.com/60244009/76137318-039bd700-6001-11ea-9b6b-33414e657e90.png)
 
 Login page
 
