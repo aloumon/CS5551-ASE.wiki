@@ -51,6 +51,8 @@ Finally, created wiki report & and record YouTube video.
 
 Empty home page (main page or tab 2)
 
+![image](https://user-images.githubusercontent.com/60244009/76137371-d6035d80-6001-11ea-9898-436981b28007.png)
+
 No Activities yet
 
 
