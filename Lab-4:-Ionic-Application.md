@@ -71,13 +71,16 @@ The another price api we using for product, it will gives the product price info
 In [ 3rd picture ]The another price api we using for product, it will gives the product price info when you type some word of the product name.
 
 Now, the code for API request part
+```javascript
+ searchapiItems(apiItemsName) {
+    var url = 'http://api.walmartlabs.com/v1/search?apiKey=vwtzj6yrpv53yrp62squshbm&lsPublisherId={Your%20LinkShare%20Publisher%20Id}&query='+encodeURI(apiItemsName);
+    this.data = this.http.get(url).map(ite => (ite));
+    var response = this.data;
+    return response; }
+```
 
-`searchapiItems(apiItemsName) {`
-    `var url = 'http://api.walmartlabs.com/v1/search?apiKey=vwtzj6yrpv53yrp62squshbm&lsPublisherId={Your%20LinkShare%20Publisher%20Id}&query='+encodeURI(apiItemsName);`
-    `this.data = this.http.get(url).map(ite => (ite));`
-    `var response = this.data;`
-    `return response; }`
-`For the testing part.`
+For the testing part.
+
 `import { async, TestBed } from "@angular/core/testing";`
 `import { IonicModule, Platform } from "ionic-angular";`
 `import { StatusBar } from "@ionic-native/status-bar";`
