@@ -36,10 +36,15 @@ Run the app and take screenshots.
 Finally, created wiki report & and record YouTube video.
 
 ### Part 1: Login and Registration Activities.
-Login & Signup page
+### Login & Signup page
+
+![image](https://user-images.githubusercontent.com/60244009/76137337-4d84bd00-6001-11ea-99a0-4ea34eb48604.png)
+
+### login page
+
 ![image](https://user-images.githubusercontent.com/60244009/76137318-039bd700-6001-11ea-9b6b-33414e657e90.png)
 
-Login page
+
 
 
 ### Part 2: A Main page.
