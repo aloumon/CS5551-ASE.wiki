@@ -69,7 +69,7 @@ Finally, access the web after typing those commands in same order.
 
 ### For Video, Please check the link below
 
-
+[click this link](https://youtu.be/A-F-Qkx8lJ4)
 ### For code and file, please check the link below
 [click link](https://github.com/aloumon/CS5551-ASE)
 ## Conclusion
