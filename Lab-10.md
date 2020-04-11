@@ -26,7 +26,7 @@ https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html
 • First we needed to create an IAM User in our AWS Account.
 And we did and here is screenshoot of user created.
 
-
+![image](https://user-images.githubusercontent.com/60244009/79035798-60058f80-7b87-11ea-9ae1-49dfc8b14a75.png)
 
 **Step 2:**
 
