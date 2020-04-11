@@ -32,6 +32,8 @@ And we did and here is screenshoot of user created.
 
 • Installing AWS CLI is needed for completing the lab 10.
 First we installed the AWS CLI and here is screenshoot of it.
+Lab_10/2_aws cli.png
+
 
 Now, To make sure we installed we had to run this command 'C:> aws --version' .
 
