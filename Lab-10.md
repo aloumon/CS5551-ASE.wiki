@@ -1,1 +1,64 @@
-Creating  AWS serverless backend 
+# Creating  AWS Lambda 
+
+Team Lab Details:
+
+**Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE**
+**Claude Aloumon https://github.com/aloumon/CS5551-ASE**
+
+### Requirements:
+
+Create AWS User.
+https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html
+
+Install aws cli.
+https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html
+
+Configure aws cli.
+https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-configure.html
+
+(Optional) Create the AWS serverless backend following below steps.
+https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html
+
+## Workflow:
+
+**Step 1:**
+• First we needed to create an IAM User in our AWS Account.
+And we did and here is screenshoot of user created.
+
+
+
+**Step 2:**
+• Installing AWS CLI is needed for completing the lab 10.
+First we installed the AWS CLI and here is screenshoot of it.
+
+Now, To make sure we installed we had to run this command 'C:> aws --version' .
+
+As you see it says we have version 2.0.6 of AWS CLI.
+
+
+**Step 3:**
+• Now Quickly we had to do the Configuring of the AWS CLI.
+As the results here is the screenshoot of it.
+
+Also, here setting the profile to default with this command 'aws s3 ls '.
+
+
+
+**Step 4:**
+• Finally, we do some of backend commands.
+Creating group named as "Lab10" with this command below:
+'aws iam create-group --group-name Lab10'.
+
+Here result on AWS website account appears of group created.
+
+and Perfectly Done!!
+
+
+For video check this link below:
+Click Here
+
+Source Code:
+Click Here
+
+### **Conclusion:**
+In conclusion, we were able to do lab 10 and do AWS Lambda. and learn how to create AWS account and manage it from cmd on our machine, also learned how to do some of backend commands. The lab 10 is easy to preformed and wasn't hard at all just takes time to do.
