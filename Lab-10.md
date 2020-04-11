@@ -49,9 +49,12 @@ As you see it says we have version 2.0.6 of AWS CLI.
 
 • Now Quickly we had to do the Configuring of the AWS CLI.
 As the results here is the screenshoot of it.
+
 ![image](https://user-images.githubusercontent.com/60244009/79036022-89271f80-7b89-11ea-9c84-9c3eac199da8.png)
 
 Also, here setting the profile to default with this command 'aws s3 ls '.
+
+
 
 
 
