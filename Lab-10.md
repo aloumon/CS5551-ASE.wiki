@@ -64,6 +64,8 @@ Also, here setting the profile to default with this command 'aws s3 ls '.
 • Finally, we do some of backend commands.
 Creating group named as "Lab10" with this command below:
 'aws iam create-group --group-name Lab10'.
+![image](https://user-images.githubusercontent.com/60244009/79036080-25e9bd00-7b8a-11ea-8cf6-d2b38457e047.png)
+
 
 Here result on AWS website account appears of group created.
 
