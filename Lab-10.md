@@ -54,6 +54,7 @@ As the results here is the screenshoot of it.
 
 Also, here setting the profile to default with this command 'aws s3 ls '.
 
+![image](https://user-images.githubusercontent.com/60244009/79036060-f044d400-7b89-11ea-98e2-111fc1c2978a.png)
 
 
 
