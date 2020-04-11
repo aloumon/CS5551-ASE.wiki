@@ -9,15 +9,20 @@ Team Lab Details:
 ### Requirements:
 
 Create AWS User.
+
 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html
 
 Install aws cli.
+
 https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html
 
 Configure aws cli.
+
 https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-configure.html
 
+
 (Optional) Create the AWS serverless backend following below steps.
+
 https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html
 
 ## Workflow:
@@ -81,6 +86,7 @@ For video check this link below:
 
 
 Source Code:
+
 [Click Here](https://github.com/Alshaikh1abbas/CS5551-ASE/tree/master/Lab_10)
 
 ### **Conclusion:**
