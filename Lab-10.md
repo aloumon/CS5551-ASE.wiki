@@ -22,12 +22,14 @@ https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html
 ## Workflow:
 
 **Step 1:**
+
 • First we needed to create an IAM User in our AWS Account.
 And we did and here is screenshoot of user created.
 
 
 
 **Step 2:**
+
 • Installing AWS CLI is needed for completing the lab 10.
 First we installed the AWS CLI and here is screenshoot of it.
 
@@ -37,6 +39,7 @@ As you see it says we have version 2.0.6 of AWS CLI.
 
 
 **Step 3:**
+
 • Now Quickly we had to do the Configuring of the AWS CLI.
 As the results here is the screenshoot of it.
 
@@ -45,6 +48,7 @@ Also, here setting the profile to default with this command 'aws s3 ls '.
 
 
 **Step 4:**
+
 • Finally, we do some of backend commands.
 Creating group named as "Lab10" with this command below:
 'aws iam create-group --group-name Lab10'.
