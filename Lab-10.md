@@ -39,6 +39,9 @@ First we installed the AWS CLI and here is screenshoot of it.
 
 Now, To make sure we installed we had to run this command 'C:> aws --version' .
 
+![image](https://user-images.githubusercontent.com/60244009/79035975-00a87f00-7b89-11ea-80cb-b5d6565fc64a.png)
+
+
 As you see it says we have version 2.0.6 of AWS CLI.
 
 
