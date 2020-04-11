@@ -69,6 +69,8 @@ Creating group named as "Lab10" with this command below:
 
 Here result on AWS website account appears of group created.
 
+![image](https://user-images.githubusercontent.com/60244009/79036102-6f3a0c80-7b8a-11ea-847b-95ef29d3b415.png)
+
 and Perfectly Done!!
 
 
