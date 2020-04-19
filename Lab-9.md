@@ -65,19 +65,18 @@ This will go away and fetch the required express node module which we’ll be us
 Note - We are using Express here in this particular example, but the concepts in this tutorial are framework-agnostic and can be used with other web application frameworks such as Koa.
 
 Now that we have all of our dependencies installed, we can go ahead and write some code! Create a new file within your project directory called index.js.
-```
-index.js
+```index.js
 const express = require('express')
 const app = express()
 const port = 3000
-
 app.get('/', (req, res) => res.send('Hello World!'))
 app.listen(port, 
     () => console.log(`Simple Express app listening on port ${port}!`))```
 
+
 This is an incredibly simple application that returns Hello World! whenever you hit the / path on port 3000. You can subsequently start this application like so:
-```
-$ node index.js
+
+```$ node index.js
 Example app listening on port 3000!```
 
 With this now running, navigate to http://localhost:3000/ in your browser and you will see your application returning the expected Hello World! back to you.
