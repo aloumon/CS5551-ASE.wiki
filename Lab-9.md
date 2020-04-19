@@ -126,15 +126,17 @@ Let’s open up http://localhost:3000/secret in our browser window now that this
 http://localhost:3000/secret
 {
     "message": "THIS IS SUPER SECRET, DO NOT SHARE!"
-}```
+}
+```
 
 And when we open up the /readme endpoint, we should see the following:
 
 
 ```http://localhost:3000/secret
-{
+   {
     "message": "This is open to the world!"
-}```
+    }
+```
 
 
 Perfect, in this step we have been able to add 2 additional endpoints to our application that we will be attempting to protect with JWT validation in the next step of this tutorial.
@@ -145,7 +147,8 @@ In this step, we are going to create 1 additional endpoint for our application t
 
 In order for us to generate and validate these JWTs, we’ll need to first import the jsonwebtoken node module:
 
-```$ npm install --save jsonwebtoken ```
+``` $ npm install --save jsonwebtoken 
+```
 
 Once we have this node module installed, we can then go ahead and create a custom /jwt endpoint which will create a JWT token for us which features an incredibly simple payload { "body": "stuff" } and is signed using a private key that I generated for a deprecated project.
 
@@ -179,11 +182,13 @@ OSYASRE9WF/eM0DM0eHPGGahdC42OfE1cCOYH7WDa5mtGB0ggHxMKjsj2tk+kpFS
 i132TIECgYAiDd+OSokfZYi8mqjIoMI946+Hlb7lisb7CXksM69A+oWJrfkCwOMq
 O3tExLbxtd7KZuAg1xH2thimIeT6tuCbCSAFGzr4EWCe7iavVzevHr98ivPLYXte
 dyWl3YlvqO+SUuieGvHISlekblMO/4tcUscmKmo+FgkMroBsePcdEA==
------END RSA PRIVATE KEY-----```
+-----END RSA PRIVATE KEY-----
+```
 
 Next, open up your index.js and add the following:
 
-```index.js
+```
+index.js
 const jwt = require('jsonwebtoken');
 const fs = require('fs')
 
@@ -198,6 +203,7 @@ app.get('/jwt', (req, res) => {
 
 // ... the rest of our index.js
 ```
+
 When we open up http://localhost:3000/jwt in our browser after restarting our application, we should see a valid JSON Web Token returned to us:
 
 ```http://localhost:3000/jwt
@@ -245,20 +251,25 @@ Now that we have this isAuthorized function, we can update our /secret endpoint 
 ```index.js
 app.get('/secret', isAuthorized, (req, res) => {
     res.json({ "message" : "THIS IS SUPER SECRET, DO NOT SHARE!" })
-})```
+})
+```
+
 
 If we restart our application and try hitting the /secret endpoint once again, we should see the following response:
 
 ```
-http://localhost:3000/secret
-{
+ http://localhost:3000/secret
+ {
     "error": "Not Authorized"
-}
+ }
 ```
+
 Perfect, this has worked exactly as expected and we aren’t able to access our /secret endpoint without the appropriate Authorization header set. Let’s attempt to hit this endpoint with a curl command, we’ll add the Authorization header and set it to jwt along with a valid JWT retrieved from our /jwt endpoint.
 
-```curl -H "Authorization: jwt " http://localhost:3000/secret
-{"message":"THIS IS SUPER SECRET, DO NOT SHARE!"}% ```
+```
+curl -H "Authorization: jwt " http://localhost:3000/secret
+{"message":"THIS IS SUPER SECRET, DO NOT SHARE!"}% 
+```
 
 Awesome, with this valid JWT in our Authorization header, we’ve been able to access the /secret endpoint!
 
