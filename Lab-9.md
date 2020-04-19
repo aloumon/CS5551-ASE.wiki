@@ -57,15 +57,14 @@ Now that we have covered the theory, let’s set about creating a simple REST AP
 Keep everything as default values for now, we can edit this later should we need to.
 
 Now that we have initialized our project, we’ll need to install the express.js Node Module:
-
-'' $ npm install express --save''
+``` $ npm install express --save```
 
 This will go away and fetch the required express node module which we’ll be using to construct the REST API that we will be securing.
 
 Note - We are using Express here in this particular example, but the concepts in this tutorial are framework-agnostic and can be used with other web application frameworks such as Koa.
 
 Now that we have all of our dependencies installed, we can go ahead and write some code! Create a new file within your project directory called index.js.
-''
+```
 index.js
 const express = require('express')
 const app = express()
@@ -73,12 +72,12 @@ const port = 3000
 
 app.get('/', (req, res) => res.send('Hello World!'))
 app.listen(port, 
-    () => console.log(`Simple Express app listening on port ${port}!`))''
+    () => console.log(`Simple Express app listening on port ${port}!`))```
 
 This is an incredibly simple application that returns Hello World! whenever you hit the / path on port 3000. You can subsequently start this application like so:
-''
+```
 $ node index.js
-Example app listening on port 3000!''
+Example app listening on port 3000!```
 
 With this now running, navigate to http://localhost:3000/ in your browser and you will see your application returning the expected Hello World! back to you.
 
@@ -90,7 +89,7 @@ I’m going to keep this super simple for now so that we can focus on the JWT au
 
 Open up your index.js file once again. Let’s add a few new HTTP GET endpoints:
 
-''index.js
+```index.js
 const express = require('express')
 const app = express()
 const port = 3000
@@ -108,25 +107,31 @@ app.get('/readme', (req, res) => {
 })
 
 app.listen(port, 
-    () => console.log(`Simple Express app listening on port ${port}!`)) ''
+    () => console.log(`Simple Express app listening on port ${port}!`)) ```
+
 
 Now that we have these endpoints, let’s re-run our application to ensure we haven’t broken anything:
 
 
-''$ node index.js''
-Simple Express app listening on port 3000!
+```$ node index.js
+Simple Express app listening on port 3000!```
+
 Let’s open up http://localhost:3000/secret in our browser window now that this is up and running. You will see the following response:
-''
+
+```
 http://localhost:3000/secret
 {
     "message": "THIS IS SUPER SECRET, DO NOT SHARE!"
-}
+}```
+
 And when we open up the /readme endpoint, we should see the following:
 
-http://localhost:3000/secret
+
+```http://localhost:3000/secret
 {
     "message": "This is open to the world!"
-}''
+}```
+
 
 Perfect, in this step we have been able to add 2 additional endpoints to our application that we will be attempting to protect with JWT validation in the next step of this tutorial.
 
@@ -136,13 +141,13 @@ In this step, we are going to create 1 additional endpoint for our application t
 
 In order for us to generate and validate these JWTs, we’ll need to first import the jsonwebtoken node module:
 
-''$ npm install --save jsonwebtoken ''
+```$ npm install --save jsonwebtoken ```
 
 Once we have this node module installed, we can then go ahead and create a custom /jwt endpoint which will create a JWT token for us which features an incredibly simple payload { "body": "stuff" } and is signed using a private key that I generated for a deprecated project.
 
 Create a new file within your project direct called private.pem and add the following key:
 
-''
+```
 private.pem
 -----BEGIN RSA PRIVATE KEY-----
 MIIEpAIBAAKCAQEAyVTQ9QxfutaYXKBbYfZbH2vhIWoIPEjAFSbsy1PZoIcclUQR
@@ -170,11 +175,11 @@ OSYASRE9WF/eM0DM0eHPGGahdC42OfE1cCOYH7WDa5mtGB0ggHxMKjsj2tk+kpFS
 i132TIECgYAiDd+OSokfZYi8mqjIoMI946+Hlb7lisb7CXksM69A+oWJrfkCwOMq
 O3tExLbxtd7KZuAg1xH2thimIeT6tuCbCSAFGzr4EWCe7iavVzevHr98ivPLYXte
 dyWl3YlvqO+SUuieGvHISlekblMO/4tcUscmKmo+FgkMroBsePcdEA==
------END RSA PRIVATE KEY-----''
+-----END RSA PRIVATE KEY-----```
 
 Next, open up your index.js and add the following:
 
-index.js
+```index.js
 const jwt = require('jsonwebtoken');
 const fs = require('fs')
 
@@ -188,17 +193,20 @@ app.get('/jwt', (req, res) => {
 
 
 // ... the rest of our index.js
+```
 When we open up http://localhost:3000/jwt in our browser after restarting our application, we should see a valid JSON Web Token returned to us:
 
-http://localhost:3000/jwt
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJib2R5Ijoic3R1ZmYiLCJpYXQiOjE1NTg4MTUyMzl9.3Z8G-kCEfr2Xch1FnaEAOeywcVs6aJZ3sbCARybWCgM
-Awesome, we now have a valid JWT that we can use to test the authentication we are going to be building in the next part of this tutorial!
+```http://localhost:3000/jwt
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJib2R5Ijoic3R1ZmYiLCJpYXQiOjE1NTg4MTUyMzl9.3Z8G-kCEfr2Xch1FnaEAOeywcVs6aJZ3sbCARybWCgM ```
+
+Awesome, we now have a valid JWT that we can use to test the authentication we are going to be building in the next part 
+of this tutorial!
 
 ## Authentication Middleware
 
 Let’s have a look at the authentication function which will look at an incoming request and parse it for an Authorization header.
 
-''index.js
+```index.js
 function isAuthenticated(req, res, next) {
     if (typeof req.headers.authorization !== "undefined") {
         // retrieve the authorization header and parse out the
@@ -225,26 +233,31 @@ function isAuthenticated(req, res, next) {
         res.status(500).json({ error: "Not Authorized" });
         throw new Error("Not Authorized");
     }
-}''
+}
+```
 
 Now that we have this isAuthorized function, we can update our /secret endpoint to use this function as middleware.
 
-index.js
+```index.js
 app.get('/secret', isAuthorized, (req, res) => {
     res.json({ "message" : "THIS IS SUPER SECRET, DO NOT SHARE!" })
-})
+})```
+
 If we restart our application and try hitting the /secret endpoint once again, we should see the following response:
 
+```
 http://localhost:3000/secret
 {
     "error": "Not Authorized"
 }
+```
 Perfect, this has worked exactly as expected and we aren’t able to access our /secret endpoint without the appropriate Authorization header set. Let’s attempt to hit this endpoint with a curl command, we’ll add the Authorization header and set it to jwt along with a valid JWT retrieved from our /jwt endpoint.
 
-''curl -H "Authorization: jwt " http://localhost:3000/secret
-{"message":"THIS IS SUPER SECRET, DO NOT SHARE!"}% ''
+```curl -H "Authorization: jwt " http://localhost:3000/secret
+{"message":"THIS IS SUPER SECRET, DO NOT SHARE!"}% ```
 
 Awesome, with this valid JWT in our Authorization header, we’ve been able to access the /secret endpoint!
+
 
 # For Video, Please check the link below
 
