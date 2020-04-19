@@ -66,12 +66,13 @@ Note - We are using Express here in this particular example, but the concepts in
 
 Now that we have all of our dependencies installed, we can go ahead and write some code! Create a new file within your project directory called index.js.
 ```index.js
-const express = require('express')
-const app = express()
-const port = 3000
-app.get('/', (req, res) => res.send('Hello World!'))
-app.listen(port, 
-    () => console.log(`Simple Express app listening on port ${port}!`))```
+    const express = require('express')
+    const app = express()
+    const port = 3000
+    app.get('/', (req, res) => res.send('Hello World!'))
+    app.listen(port, 
+    () => console.log(`Simple Express app listening on port ${port}!`))
+```
 
 
 This is an incredibly simple application that returns Hello World! whenever you hit the / path on port 3000. You can subsequently start this application like so:
