@@ -109,14 +109,16 @@ app.get('/readme', (req, res) => {
 })
 
 app.listen(port, 
-    () => console.log(`Simple Express app listening on port ${port}!`)) ```
+    () => console.log(`Simple Express app listening on port ${port}!`)) 
+```
 
 
 Now that we have these endpoints, let’s re-run our application to ensure we haven’t broken anything:
 
 
 ```$ node index.js
-Simple Express app listening on port 3000!```
+   Simple Express app listening on port 3000!
+```
 
 Let’s open up http://localhost:3000/secret in our browser window now that this is up and running. You will see the following response:
 
