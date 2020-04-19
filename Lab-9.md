@@ -247,5 +247,15 @@ curl -H "Authorization: jwt " http://localhost:3000/secret
 {"message":"THIS IS SUPER SECRET, DO NOT SHARE!"}% 
 Awesome, with this valid JWT in our Authorization header, we’ve been able to access the /secret endpoint!
 
-Conclusion
+# For Video, Please check the link below
+
+click this link
+
+# For code and file, please check the link below
+
+click link
+
+# Conclusion
+
+
 So, in this tutorial, we have managed to create an isAuthenticated middleware function that we can wrap our express API Endpoints with. This isAuthenticated function parses incoming HTTP requests to check if they have the appropriate Authorization header set and then checks to see whether the value of this header is a valid JWT token that has been signed with a specific private key.
