@@ -147,7 +147,8 @@ In this step, we are going to create 1 additional endpoint for our application t
 
 In order for us to generate and validate these JWTs, we’ll need to first import the jsonwebtoken node module:
 
-``` $ npm install --save jsonwebtoken 
+``` 
+$ npm install --save jsonwebtoken 
 ```
 
 Once we have this node module installed, we can then go ahead and create a custom /jwt endpoint which will create a JWT token for us which features an incredibly simple payload { "body": "stuff" } and is signed using a private key that I generated for a deprecated project.
@@ -207,7 +208,8 @@ app.get('/jwt', (req, res) => {
 When we open up http://localhost:3000/jwt in our browser after restarting our application, we should see a valid JSON Web Token returned to us:
 
 ```http://localhost:3000/jwt
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJib2R5Ijoic3R1ZmYiLCJpYXQiOjE1NTg4MTUyMzl9.3Z8G-kCEfr2Xch1FnaEAOeywcVs6aJZ3sbCARybWCgM ```
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJib2R5Ijoic3R1ZmYiLCJpYXQiOjE1NTg4MTUyMzl9.3Z8G-kCEfr2Xch1FnaEAOeywcVs6aJZ3sbCARybWCgM 
+```
 
 Awesome, we now have a valid JWT that we can use to test the authentication we are going to be building in the next part 
 of this tutorial!
