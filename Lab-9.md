@@ -57,7 +57,8 @@ Now that we have covered the theory, let’s set about creating a simple REST AP
 Keep everything as default values for now, we can edit this later should we need to.
 
 Now that we have initialized our project, we’ll need to install the express.js Node Module:
-``` $ npm install express --save```
+
+```$ npm install express --save```
 
 This will go away and fetch the required express node module which we’ll be using to construct the REST API that we will be securing.
 
