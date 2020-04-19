@@ -1,4 +1,31 @@
 Deploy Node JS on Mongo DB using MEAN Process
+Team Lab Detail
+
+• Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE
+
+• Claude Aloumon https://github.com/aloumon/CS5551-ASE
+
+# REquirement
+
+1. Sign up for MongoDB Atlas 
+
+1. Cluster creation
+
+1. Cluster Connection
+
+1. Connection to application
+
+1. Creating Collection
+
+1. Database Creation
+
+1. creation of the API using post/get/ method
+
+
+# Step by Step
+
+
+
 # Step 1
 
 Sign up for Mongo DB Atlas 
@@ -31,8 +58,14 @@ using post/get/ method
 # Step 8
 
 Verification of deployment
- 
-# Link video
+
+# For Video, Please check the link below
+
+click this link
+
+# For code and file, please check the link below
+
+click link 
 
 # Conclusion
 
