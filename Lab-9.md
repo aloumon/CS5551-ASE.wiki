@@ -52,7 +52,7 @@ This private RSA key is only known by the server issuing any JWTs used and thus,
 
 Now that we have covered the theory, let’s set about creating a simple REST API in NodeJS that uses Express.JS. Create a new directory in which our project will live and run the following:
 
-''$ npm init''
+```$ npm init```
 
 Keep everything as default values for now, we can edit this later should we need to.
 
