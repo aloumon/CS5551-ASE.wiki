@@ -1,4 +1,33 @@
-NodeJS JWT Authentication 
+# Lab9 NodeJS JWT Authentication 
+
+# Team Lab Detail
+
+• Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE
+
+• Claude Aloumon https://github.com/aloumon/CS5551-ASE
+
+# REquirement
+
+1. Goals
+1. Prerequisites
+1. Video Tutorial
+1. Introduction
+1. JWTs or JSON Web Tokens
+1. Structure
+1. A Basic REST API
+1. Adding a few Endpoints
+1. Generating a Valid JWT
+1. Authentication Middleware
+
+
+
+# Step-By-Step:
+
+
+
+
+
+
 Goals
 By the end of this tutorial, we will have covered the following:
 
