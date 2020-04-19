@@ -78,7 +78,8 @@ Now that we have all of our dependencies installed, we can go ahead and write so
 This is an incredibly simple application that returns Hello World! whenever you hit the / path on port 3000. You can subsequently start this application like so:
 
 ```$ node index.js
-Example app listening on port 3000!```
+Example app listening on port 3000!
+```
 
 With this now running, navigate to http://localhost:3000/ in your browser and you will see your application returning the expected Hello World! back to you.
 
