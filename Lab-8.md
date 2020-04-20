@@ -35,6 +35,8 @@ Sign up for Mongo DB Atlas
 # Step 2
 
 Cluster creation
+![image](https://user-images.githubusercontent.com/60244009/79712111-9631c600-828f-11ea-9c7c-4d5163f6d5de.png)
+
 
 # Step 3
 
