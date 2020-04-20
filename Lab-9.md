@@ -278,7 +278,7 @@ Awesome, with this valid JWT in our Authorization header, we’ve been able to a
 
 # For Video, Please check the link below
 
-click this link
+[Click this link](https://www.youtube.com/watch?v=d8LPbctur2g&feature=youtu.be)
 
 # For code and file, please check the link below
 
@@ -287,4 +287,4 @@ click this link
 # Conclusion
 
 
-So, in this tutorial, we have managed to create an isAuthenticated middleware function that we can wrap our express API Endpoints with. This isAuthenticated function parses incoming HTTP requests to check if they have the appropriate Authorization header set and then checks to see whether the value of this header is a valid JWT token that has been signed with a specific private key.
+So, in this tutorial, we have managed to create an is Authenticated middleware function that we can wrap our express API Endpoints with. This is Authenticated function parses incoming HTTP requests to check if they have the appropriate Authorization header set and then checks to see whether the value of this header is a valid JWT token that has been signed with a specific private key.
