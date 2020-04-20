@@ -162,9 +162,6 @@ router.delete('/:id', function(req, res, next){
 module.exports = router;
 
 ```
-# Step 8
-
-Verification of deployment
 
 # For Video, Please check the link below
 
