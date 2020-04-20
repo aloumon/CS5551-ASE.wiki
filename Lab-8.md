@@ -54,10 +54,15 @@ Connection to application
 # Step 5
 
 Creating Collection
+![image](https://user-images.githubusercontent.com/60244009/79713281-f7a76400-8292-11ea-95fb-44c8a74fe54c.png)
+
 
 # Step 6
 
 Database Creation
+![image](https://user-images.githubusercontent.com/60244009/79713213-c6c72f00-8292-11ea-9e30-0950d23a3b0e.png)
+
+
 
 # Step 7
 
