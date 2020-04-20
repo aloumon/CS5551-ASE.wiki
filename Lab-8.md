@@ -28,23 +28,28 @@ Team Lab Detail
 
 # Step 1
 
-Sign up for Mongo DB Atlas 
+### Sign up for Mongo DB Atlas 
 
 ![image](https://user-images.githubusercontent.com/60244009/79711688-22db8480-828e-11ea-8e49-7de75bf0aa1e.png)
 
 # Step 2
 
-Cluster creation
+### Cluster creation
+
 ![image](https://user-images.githubusercontent.com/60244009/79712111-9631c600-828f-11ea-9c7c-4d5163f6d5de.png)
 
 
 # Step 3
 
-Cluster Connection
+### Cluster Connection
+
+![image](https://user-images.githubusercontent.com/60244009/79712249-f32d7c00-828f-11ea-9364-35d31d1ca213.png)
+
 
 # Step 4
 
 Connection to application
+![image](https://user-images.githubusercontent.com/60244009/79712719-4522d180-8291-11ea-9cf4-92e1b6a1f149.png)
 
 # Step 5
 
