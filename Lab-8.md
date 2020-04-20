@@ -30,6 +30,8 @@ Team Lab Detail
 
 Sign up for Mongo DB Atlas 
 
+![image](https://user-images.githubusercontent.com/60244009/79711688-22db8480-828e-11ea-8e49-7de75bf0aa1e.png)
+
 # Step 2
 
 Cluster creation
